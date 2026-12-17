@@ -1,7 +1,7 @@
 name = "EMEnvironment"
 uuid = "8eb03928-e61c-4cd2-99b0-eb15c6e99e14"
 authors = ["Lukas Grunwald <lukas.grunwald@rwth-aachen.de>"]
-version = "0.1.0"
+version = "0.2.0"
 
 [deps]
 
