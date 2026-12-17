@@ -1,0 +1,15 @@
+name = "EMEnvironment"
+uuid = "8eb03928-e61c-4cd2-99b0-eb15c6e99e14"
+authors = ["Lukas Grunwald <lukas.grunwald@rwth-aachen.de>"]
+version = "0.1.0"
+
+[deps]
+
+[compat]
+julia = "1.12"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
