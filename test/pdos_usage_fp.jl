@@ -6,8 +6,10 @@ using EMEnvironment
 
 @plot_setup :std
 
-pdos_par = PdosFabryPerotParallel(1, 1, false)
-pdos_ort =PdosFabryPerotOrthogonal(1, 1, false)
+Γ0, wc = 1.0, 1.0
+add_quadratic = true
+pdos_par = PdosFabryPerotParallel(Γ0, wc, add_quadratic)
+pdos_ort = PdosFabryPerotOrthogonal(Γ0, wc, add_quadratic)
 
 x = 0.0:1e-3:8.0
 
